@@ -8,3 +8,9 @@
 - ユーザーを待たせないための処理を考える
   - Reactをやったほうが早い気がする... (でぃ)
   
+
+iosはHealthKit、AndroidはHealthConnectっていうAPIがあるみたいっす。
+両方で使えるAPIはあるのかよくわかりませんでした。
+加速度センサーのAPIもiosが使えないみたいらしいです。[ブラウザーの互換性](https://developer.mozilla.org/ja/docs/Web/API/Sensor_APIs#%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%83%BC%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7)(わ)
+
+後iosとかで開発する時はフロントはswiftとかになりそう？[iosで正しく歩数を取得する](https://qiita.com/sato-shin/items/a1b6026359d340afe91b)(わ)
