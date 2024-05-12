@@ -14,3 +14,4 @@ iosはHealthKit、AndroidはHealthConnectっていうAPIがあるみたいっす
 加速度センサーのAPIもiosが使えないみたいらしいです。[ブラウザーの互換性](https://developer.mozilla.org/ja/docs/Web/API/Sensor_APIs#%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%83%BC%E3%81%AE%E4%BA%92%E6%8F%9B%E6%80%A7)(わ)
 
 後iosとかで開発する時はフロントはswiftとかになりそう？[iosで正しく歩数を取得する](https://qiita.com/sato-shin/items/a1b6026359d340afe91b)(わ)
+=> swiftって、iphone用にアプリ開発するものだよね。ブラウザ経由で使えるようにしたいから、言語はRuby on Rails、ブラウザでスマホレスポンシブ対応という感じをイメージしてたけど、swiftでウェブアプリ作成できるんか ??(でぃ)
