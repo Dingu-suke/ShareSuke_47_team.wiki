@@ -16,3 +16,7 @@ iosはHealthKit、AndroidはHealthConnectっていうAPIがあるみたいっす
 後iosとかで開発する時はフロントはswiftとかになりそう？[iosで正しく歩数を取得する](https://qiita.com/sato-shin/items/a1b6026359d340afe91b)(わ)
 
 => swiftって、iphone用にアプリ開発するものだよね。ブラウザ経由で使えるようにしたいから、言語はRuby on Rails、ブラウザでスマホレスポンシブ対応という感じをイメージしてたけど、swiftでウェブアプリ作成できるんか ??(でぃ)
+
+いろんなフレームワークがあるみたいですね[まとめ](https://www.sejuku.net/blog/11112)
+ただキャッチアップ時間かかりそうなんで却下ですね😭
+APIって使ったことないんで謎なんですけどこれってrailsで使えそうですか？[healthkit](https://developer.apple.com/documentation/healthkit/)(わ)
