@@ -20,3 +20,6 @@ iosはHealthKit、AndroidはHealthConnectっていうAPIがあるみたいっす
 いろんなフレームワークがあるみたいですね[まとめ](https://www.sejuku.net/blog/11112)
 ただキャッチアップ時間かかりそうなんで却下ですね😭
 APIって使ったことないんで謎なんですけどこれってrailsで使えそうですか？[healthkit](https://developer.apple.com/documentation/healthkit/)(わ)
+
+うーむ、Rialsでは直接的にはセンサーデータにアクセス不可なようです。=> ネイティブアプリを作らねばならない模様です。 iphone => ネイティブアプリ => rails
+これは、ちょっと万歩計は現実的ではなさそうかも、と思いました。今からなら変更間に合うけど、みんなどう??
